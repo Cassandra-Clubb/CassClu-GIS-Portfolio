@@ -14,6 +14,7 @@
     --dark-sage: #365b48;
     --deep-sage: #294536;
     --soft-sage: #e9f1ec;
+    --cream: #F7F1E3;
     --text: #333;
 }
 
@@ -33,15 +34,15 @@ body {
     font-size: 1.1rem;
     line-height: 1.8;
     color: var(--text);
-    background: #ffffff;
+    background: var(--cream);
 }
 
 nav {
     position: sticky;
     top: 0;
-    background: rgba(255, 255, 255, 0.97);
+    background: rgba(247, 241, 227, 0.97);
     padding: 1.15rem 5%;
-    border-bottom: 1px solid #eaeaea;
+    border-bottom: 1px solid rgba(75, 83, 66, 0.14);
     z-index: 100;
 }
 
@@ -66,19 +67,46 @@ nav a:hover {
 }
 
 .hero {
-    min-height: 34vh;
+    position: relative;
+    isolation: isolate;
+    min-height: 48vh;
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
-    padding: 48px 20px;
+    padding: clamp(5rem, 11vw, 9rem) 24px clamp(8rem, 14vw, 12rem);
     width: 100%;
-    background: var(--sage);
+    overflow: hidden;
+    background-color: #66745e;
+    background-image:
+        linear-gradient(180deg, rgba(20, 33, 25, 0.43) 0%, rgba(20, 33, 25, 0.3) 53%, rgba(20, 33, 25, 0.2) 100%),
+        url('https://texasprairie.org/wp-content/uploads/2023/06/20211001_093921-Swamp-Daisy_H.-angustifolius-scaled.jpg');
+    background-size: cover;
+    background-position: center 54%;
     color: #fff;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: auto 0 0;
+    height: clamp(150px, 24vw, 280px);
+    background: linear-gradient(
+        to bottom,
+        rgba(247, 241, 227, 0) 0%,
+        rgba(247, 241, 227, 0.28) 35%,
+        rgba(247, 241, 227, 0.72) 70%,
+        var(--cream) 100%
+    );
+    pointer-events: none;
 }
 
 .hero-inner {
     max-width: 900px;
+    position: relative;
+    z-index: 1;
+    text-shadow: 0 2px 18px rgba(0, 0, 0, 0.42);
 }
 
 .eyebrow {
@@ -87,7 +115,7 @@ nav a:hover {
     letter-spacing: 0.2rem;
     text-transform: uppercase;
     margin-bottom: 10px;
-    opacity: 0.9;
+    opacity: 0.95;
 }
 
 .hero h1 {
@@ -102,7 +130,7 @@ nav a:hover {
     font-size: 1.1rem;
     max-width: 700px;
     margin: 0 auto;
-    color: rgba(255,255,255,0.96);
+    color: rgba(255,255,255,0.98);
 }
 
 section {
@@ -189,7 +217,7 @@ h2 {
     border: 1px solid #e2e5e2;
     border-radius: 12px;
     overflow: hidden;
-    background: white;
+    background: #fffefa;
     transition: 0.3s ease;
     box-shadow: 0 3px 10px rgba(0,0,0,0.04);
 }
@@ -338,7 +366,7 @@ h2 {
 footer {
     text-align: center;
     padding: 36px;
-    background: #f8f9fa;
+    background: var(--cream);
     color: #666;
 }
 
@@ -352,7 +380,10 @@ footer {
     }
 
     .hero {
-        min-height: 34vh;
+        min-height: 42vh;
+        padding-top: 5rem;
+        padding-bottom: 9rem;
+        background-position: 58% center;
     }
 
     .hero h1 {
@@ -381,6 +412,18 @@ footer {
     .project-card:last-child:nth-child(odd) {
         grid-column: auto;
         width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
     }
 }
 </style>
@@ -418,7 +461,7 @@ with an anticipated graduation date of December 2028.
 <p>
 My work focuses on environmental analysis, conservation planning, and resource management.
 I am particularly interested in using spatial analysis to examine land-cover change,
-habitat fragmentation, and the impacts of environmental change on ecosystems. Applying GIS to 
+habitat fragmentation, and the impacts of environmental change on ecosystems. Applying GIS to
 identify priority areas for conservation, develop green corridor networks, and better understand
 wildlife movement and ecological connectivity.
 </p>
