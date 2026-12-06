@@ -18,16 +18,8 @@
     --text: #333;
 }
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
 body {
     font-family: 'Inter', Arial, sans-serif;
     font-weight: 400;
@@ -36,7 +28,6 @@ body {
     color: var(--text);
     background: var(--cream);
 }
-
 nav {
     position: sticky;
     top: 0;
@@ -45,14 +36,7 @@ nav {
     border-bottom: 1px solid rgba(75, 83, 66, 0.14);
     z-index: 100;
 }
-
-nav ul {
-    display: flex;
-    gap: 3rem;
-    justify-content: center;
-    list-style: none;
-}
-
+nav ul { display: flex; gap: 3rem; justify-content: center; list-style: none; }
 nav a {
     font-family: 'Poppins', sans-serif;
     font-size: 1rem;
@@ -61,11 +45,7 @@ nav a {
     color: #333;
     transition: color 0.2s ease;
 }
-
-nav a:hover {
-    color: var(--dark-sage);
-}
-
+nav a:hover { color: var(--dark-sage); }
 .hero {
     position: relative;
     isolation: isolate;
@@ -86,7 +66,6 @@ nav a:hover {
     background-repeat: no-repeat;
     color: #fff;
 }
-
 .hero::after {
     content: "";
     position: absolute;
@@ -95,23 +74,19 @@ nav a:hover {
     right: 0;
     bottom: 0;
     height: clamp(150px, 24vw, 280px);
-    background: linear-gradient(
-        to bottom,
+    background: linear-gradient(to bottom,
         rgba(247, 241, 227, 0) 0%,
         rgba(247, 241, 227, 0.25) 32%,
         rgba(247, 241, 227, 0.68) 68%,
-        var(--cream) 100%
-    );
+        var(--cream) 100%);
     pointer-events: none;
 }
-
 .hero-inner {
     max-width: 900px;
     position: relative;
     z-index: 1;
     text-shadow: 0 3px 20px rgba(0, 0, 0, 0.52);
 }
-
 .eyebrow {
     font-family: 'Poppins', sans-serif;
     font-size: 0.85rem;
@@ -120,7 +95,6 @@ nav a:hover {
     margin-bottom: 10px;
     opacity: 0.95;
 }
-
 .hero h1 {
     font-family: 'Poppins', sans-serif;
     font-size: 4rem;
@@ -128,20 +102,8 @@ nav a:hover {
     margin-bottom: 1.25rem;
     font-weight: 600;
 }
-
-.tagline {
-    font-size: 1.1rem;
-    max-width: 700px;
-    margin: 0 auto;
-    color: rgba(255,255,255,0.98);
-}
-
-section {
-    width: min(100%, 1200px);
-    margin: 0 auto;
-    padding: 96px 32px;
-}
-
+.tagline { font-size: 1.1rem; max-width: 700px; margin: 0 auto; color: rgba(255,255,255,0.98); }
+section { width: min(100%, 1200px); margin: 0 auto; padding: 96px 32px; }
 h2 {
     font-family: 'Poppins', sans-serif;
     margin-bottom: 36px;
@@ -150,51 +112,26 @@ h2 {
     line-height: 1.3;
     font-weight: 600;
 }
-
-#about h2 {
-    text-align: left;
-}
-
+#about h2 { text-align: left; }
 .about-layout {
     display: grid;
     grid-template-columns: minmax(0, 1fr) 340px;
     align-items: center;
     gap: 64px;
 }
-
-.about {
-    max-width: 65ch;
-    text-align: left;
+.about { max-width: 65ch; text-align: left; }
+.about p + p { margin-top: 1.5rem; }
+.resume-link {
+    color: var(--dark-sage);
+    font-weight: 600;
+    text-underline-offset: 0.2em;
+    transition: color 0.2s ease;
 }
-
-.about p + p {
-    margin-top: 1.5rem;
-}
-
-.resume-button {
-    display: inline-block;
-    margin-top: 1.5rem;
-    padding: 0.8rem 1.4rem;
-    border-radius: 8px;
-    background: var(--dark-sage);
-    color: #ffffff;
-    font-weight: 700;
-    text-decoration: none;
-    box-shadow: 0 6px 18px rgba(41, 69, 54, 0.16);
-    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.resume-button:hover {
-    background: var(--deep-sage);
-    transform: translateY(-2px);
-    box-shadow: 0 10px 22px rgba(41, 69, 54, 0.22);
-}
-
-.resume-button:focus-visible {
-    outline: 3px solid #9bb9a8;
+.resume-link:hover { color: var(--deep-sage); }
+.resume-link:focus-visible, .contact a:focus-visible {
+    outline: 3px solid #789582;
     outline-offset: 3px;
 }
-
 .headshot-placeholder {
     width: 100%;
     aspect-ratio: 1;
@@ -209,13 +146,7 @@ h2 {
     font-weight: 600;
     box-shadow: 0 10px 28px rgba(28, 54, 40, 0.12);
 }
-
-.projects-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 40px;
-}
-
+.projects-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; }
 .project-card {
     border: 1px solid #e2e5e2;
     border-radius: 12px;
@@ -224,28 +155,10 @@ h2 {
     transition: 0.3s ease;
     box-shadow: 0 3px 10px rgba(0,0,0,0.04);
 }
-
-.project-card:last-child:nth-child(odd) {
-    grid-column: 1 / -1;
-    width: calc(50% - 20px);
-    justify-self: center;
-}
-
-.project-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 24px rgba(0,0,0,0.11);
-}
-
-.project-card img {
-    width: 100%;
-    height: 286px;
-    object-fit: cover;
-}
-
-.project-content {
-    padding: 30px;
-}
-
+.project-card:last-child:nth-child(odd) { grid-column: 1 / -1; width: calc(50% - 20px); justify-self: center; }
+.project-card:hover { transform: translateY(-4px); box-shadow: 0 12px 24px rgba(0,0,0,0.11); }
+.project-card img { width: 100%; height: 286px; object-fit: cover; }
+.project-content { padding: 30px; }
 .project-content h3 {
     font-family: 'Poppins', sans-serif;
     margin-bottom: 12px;
@@ -253,7 +166,6 @@ h2 {
     line-height: 1.4;
     font-weight: 600;
 }
-
 .project-button {
     margin-top: 1.25rem;
     padding: 0.75rem 1.1rem;
@@ -267,19 +179,8 @@ h2 {
     cursor: pointer;
     transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
 }
-
-.project-button:hover {
-    background: var(--deep-sage);
-    transform: translateY(-2px);
-    box-shadow: 0 6px 14px rgba(41, 69, 54, 0.2);
-}
-
-.project-button:focus-visible,
-.dialog-close:focus-visible {
-    outline: 3px solid #9bb9a8;
-    outline-offset: 3px;
-}
-
+.project-button:hover { background: var(--deep-sage); transform: translateY(-2px); box-shadow: 0 6px 14px rgba(41, 69, 54, 0.2); }
+.project-button:focus-visible, .dialog-close:focus-visible { outline: 3px solid #9bb9a8; outline-offset: 3px; }
 .project-dialog {
     width: min(700px, calc(100% - 2rem));
     max-height: 85vh;
@@ -290,150 +191,41 @@ h2 {
     box-shadow: 0 12px 30px rgba(0,0,0,0.25);
     overflow-y: auto;
 }
-
-.project-dialog::backdrop {
-    background: rgba(0, 0, 0, 0.65);
-}
-
-.project-dialog h2 {
-    text-align: left;
-    margin-bottom: 0.8rem;
-    padding-right: 2.5rem;
-}
-
-.project-dialog img {
-    width: 100%;
-    max-height: 260px;
-    object-fit: cover;
-    border-radius: 8px;
-    margin: 1rem 0;
-}
-
-.project-dialog p {
-    margin-bottom: 1rem;
-}
-
-.dialog-close {
-    float: right;
-    border: none;
-    background: transparent;
-    color: #333;
-    font-size: 1.8rem;
-    line-height: 1;
-    cursor: pointer;
-}
-
-.project-widgets {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-    gap: 1rem;
-    margin-top: 1.5rem;
-}
-
-.project-widgets div {
-    background: var(--soft-sage);
-    color: var(--deep-sage);
-    border-radius: 10px;
-    padding: 1rem;
-    font-weight: 600;
-}
-
-.project-widgets div strong {
-    display: block;
-    margin-bottom: 0.25rem;
-}
-
-.skills {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 18px;
-    justify-content: center;
-}
-
-.skill {
-    background: var(--soft-sage);
-    padding: 10px 20px;
-    border-radius: 20px;
-    color: var(--deep-sage);
-    font-weight: 600;
-}
-
-.contact {
-    text-align: center;
-}
-
-.contact p {
-    margin-bottom: 12px;
-}
-
-footer {
-    text-align: center;
-    padding: 36px;
-    background: var(--cream);
-    color: #666;
-}
-
+.project-dialog::backdrop { background: rgba(0, 0, 0, 0.65); }
+.project-dialog h2 { text-align: left; margin-bottom: 0.8rem; padding-right: 2.5rem; }
+.project-dialog img { width: 100%; max-height: 260px; object-fit: cover; border-radius: 8px; margin: 1rem 0; }
+.project-dialog p { margin-bottom: 1rem; }
+.dialog-close { float: right; border: none; background: transparent; color: #333; font-size: 1.8rem; line-height: 1; cursor: pointer; }
+.project-widgets { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+.project-widgets div { background: var(--soft-sage); color: var(--deep-sage); border-radius: 10px; padding: 1rem; font-weight: 600; }
+.project-widgets div strong { display: block; margin-bottom: 0.25rem; }
+.skills { display: flex; flex-wrap: wrap; gap: 18px; justify-content: center; }
+.skill { background: var(--soft-sage); padding: 10px 20px; border-radius: 20px; color: var(--deep-sage); font-weight: 600; }
+.contact { text-align: center; }
+.contact p { margin-bottom: 12px; }
+.contact a { color: var(--dark-sage); text-underline-offset: 0.2em; }
+.contact a:hover { color: var(--deep-sage); }
+footer { text-align: center; padding: 36px; background: var(--cream); color: #666; }
+footer .resume-link { display: inline-block; margin-bottom: 0.75rem; }
 @media (max-width: 700px) {
-    nav ul {
-        gap: 1.25rem;
-    }
-
-    nav a {
-        font-size: 0.9rem;
-    }
-
-    .hero {
-        min-height: 42vh;
-        padding-top: 5rem;
-        padding-bottom: 9rem;
-        background-position: 58% center;
-    }
-
-    .hero h1 {
-        font-size: clamp(2.6rem, 10vw, 4rem);
-    }
-
-    section {
-        padding: 72px 24px;
-    }
-
-    .about-layout {
-        grid-template-columns: 1fr;
-        gap: 36px;
-    }
-
-    .headshot-placeholder {
-        max-width: 340px;
-        margin: 0 auto;
-    }
-
-    .projects-grid {
-        grid-template-columns: 1fr;
-        gap: 28px;
-    }
-
-    .project-card:last-child:nth-child(odd) {
-        grid-column: auto;
-        width: 100%;
-    }
+    nav ul { gap: 1.25rem; }
+    nav a { font-size: 0.9rem; }
+    .hero { min-height: 42vh; padding-top: 5rem; padding-bottom: 9rem; background-position: 58% center; }
+    .hero h1 { font-size: clamp(2.6rem, 10vw, 4rem); }
+    section { padding: 72px 24px; }
+    .about-layout { grid-template-columns: 1fr; gap: 36px; }
+    .headshot-placeholder { max-width: 340px; margin: 0 auto; }
+    .projects-grid { grid-template-columns: 1fr; gap: 28px; }
+    .project-card:last-child:nth-child(odd) { grid-column: auto; width: 100%; }
 }
-
 @media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-
-    *,
-    *::before,
-    *::after {
-        transition-duration: 0.01ms !important;
-    }
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition-duration: 0.01ms !important; }
 }
 </style>
 </head>
 
 <body>
-
 <nav>
 <ul>
 <li><a href="#about">About</a></li>
@@ -453,7 +245,6 @@ footer {
 
 <section id="about">
 <h2>About Me:</h2>
-
 <div class="about-layout">
 <div class="about">
 <p>
@@ -468,23 +259,16 @@ habitat fragmentation, and the impacts of environmental change on ecosystems. Ap
 identify priority areas for conservation, develop green corridor networks, and better understand
 wildlife movement and ecological connectivity.
 </p>
-<p>
-<a class="resume-button" href="Resume2026_CassandraUpdate.pdf" target="_blank" rel="noopener noreferrer">View Resume</a>
-</p>
 </div>
-
 <div class="headshot-placeholder" role="img" aria-label="Placeholder for Cassandra Clubb's headshot">
 Headshot photo goes here
 </div>
 </div>
-
 </section>
 
 <section id="projects">
 <h2>Featured Projects</h2>
-
 <div class="projects-grid">
-
 <article class="project-card">
 <img src="ClassificationPicture.jpeg" alt="Classification Methodology project preview">
 <div class="project-content">
@@ -493,7 +277,6 @@ Headshot photo goes here
 <button class="project-button" type="button" onclick="document.getElementById('classification-details').showModal()">Explore project</button>
 </div>
 </article>
-
 <article class="project-card">
 <img src="BearEarsPicture.jpeg" alt="Ecological Representation in Bear Ears National Monument project preview">
 <div class="project-content">
@@ -502,7 +285,6 @@ Headshot photo goes here
 <button class="project-button" type="button" onclick="document.getElementById('ecological-details').showModal()">Explore project</button>
 </div>
 </article>
-
 <article class="project-card">
 <img src="Wilderness continumm.jpg" alt="Wilderness Continuum project preview">
 <div class="project-content">
@@ -511,7 +293,6 @@ Headshot photo goes here
 <button class="project-button" type="button" onclick="document.getElementById('wilderness-details').showModal()">Explore project</button>
 </div>
 </article>
-
 <article class="project-card">
 <img src="https://via.placeholder.com/600x400" alt="NDVI Classification project preview">
 <div class="project-content">
@@ -520,7 +301,6 @@ Headshot photo goes here
 <button class="project-button" type="button" onclick="document.getElementById('ndvi-details').showModal()">Explore project</button>
 </div>
 </article>
-
 <article class="project-card">
 <img src="https://via.placeholder.com/600x400" alt="Current Endeavors interactive mapping project preview">
 <div class="project-content">
@@ -529,7 +309,6 @@ Headshot photo goes here
 <button class="project-button" type="button" onclick="document.getElementById('current-details').showModal()">Explore project</button>
 </div>
 </article>
-
 </div>
 </section>
 
@@ -538,7 +317,7 @@ Headshot photo goes here
   <h2>Classification Methodology</h2>
   <img src="ClassificationPicture.jpeg" alt="Classification Methodology project image">
   <p>This project focuses on remote sensing classification methods and their application to municipal GIS.</p>
-  <a class="resume-button" href="Classification MethodEdited.pdf" target="_blank" rel="noopener noreferrer">View PDF</a>
+  <a class="resume-link" href="Classification MethodEdited.pdf" target="_blank" rel="noopener noreferrer">View PDF</a>
   <div class="project-widgets">
     <div><strong>Focus</strong>Remote sensing</div>
     <div><strong>Methods</strong>Classification</div>
@@ -551,7 +330,7 @@ Headshot photo goes here
   <h2>Ecological Representation in Bear Ears National Monument</h2>
   <img src="BearEarsPicture.jpeg" alt="Ecological Representation in Bear Ears National Monument project image">
   <p>This project focuses on conservation planning and research related to ecological representation in protected lands.</p>
-  <a class="resume-button" href="https://www.youtube.com/watch?v=tAxhLVAt8m0&t=1s" target="_blank" rel="noopener noreferrer">View Presentation</a>
+  <a class="resume-link" href="https://www.youtube.com/watch?v=tAxhLVAt8m0&t=1s" target="_blank" rel="noopener noreferrer">View Presentation</a>
   <div class="project-widgets">
     <div><strong>Focus</strong>Conservation planning</div>
     <div><strong>Work</strong>Research</div>
@@ -611,13 +390,14 @@ Headshot photo goes here
 <section id="contact">
 <h2>Contact</h2>
 <div class="contact">
-<p>Email: Ciclubb2101@gmail.com</p>
-<p>GitHub: Cassandra-Clubb</p>
-<p>LinkedIn: TBD</p>
+<p>Email: <a href="mailto:Ciclubb2101@gmail.com">Ciclubb2101@gmail.com</a></p>
+<p>GitHub: <a href="https://github.com/Cassandra-Clubb" target="_blank" rel="noopener noreferrer">Cassandra-Clubb</a></p>
+<p>LinkedIn: <a href="https://www.linkedin.com/notifications/" target="_blank" rel="noopener noreferrer">Visit my LinkedIn</a></p>
 </div>
 </section>
 
 <footer>
+<a class="resume-link" href="Resume2026_CassandraUpdate.pdf" target="_blank" rel="noopener noreferrer">View Resume</a><br>
 © 2026 Cassandra Clubb
 </footer>
 
