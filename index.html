@@ -79,24 +79,27 @@ nav a:hover {
     overflow: hidden;
     background-color: #66745e;
     background-image:
-        linear-gradient(180deg, rgba(20, 33, 25, 0.43) 0%, rgba(20, 33, 25, 0.3) 53%, rgba(20, 33, 25, 0.2) 100%),
-        url('https://texasprairie.org/wp-content/uploads/2023/06/20211001_093921-Swamp-Daisy_H.-angustifolius-scaled.jpg');
+        linear-gradient(180deg, rgba(18, 31, 23, 0.48) 0%, rgba(18, 31, 23, 0.34) 55%, rgba(18, 31, 23, 0.18) 100%),
+        url('https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=2400&q=88');
     background-size: cover;
-    background-position: center 54%;
+    background-position: center 58%;
+    background-repeat: no-repeat;
     color: #fff;
 }
 
 .hero::after {
     content: "";
     position: absolute;
-    z-index: -1;
-    inset: auto 0 0;
+    z-index: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
     height: clamp(150px, 24vw, 280px);
     background: linear-gradient(
         to bottom,
         rgba(247, 241, 227, 0) 0%,
-        rgba(247, 241, 227, 0.28) 35%,
-        rgba(247, 241, 227, 0.72) 70%,
+        rgba(247, 241, 227, 0.25) 32%,
+        rgba(247, 241, 227, 0.68) 68%,
         var(--cream) 100%
     );
     pointer-events: none;
@@ -106,7 +109,7 @@ nav a:hover {
     max-width: 900px;
     position: relative;
     z-index: 1;
-    text-shadow: 0 2px 18px rgba(0, 0, 0, 0.42);
+    text-shadow: 0 3px 20px rgba(0, 0, 0, 0.52);
 }
 
 .eyebrow {
