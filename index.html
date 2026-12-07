@@ -115,7 +115,7 @@ h2 {
 #about h2 { text-align: left; }
 .about-layout {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 340px;
+    grid-template-columns: minmax(0, 1fr) 408px;
     align-items: center;
     gap: 64px;
 }
@@ -132,18 +132,13 @@ h2 {
     outline: 3px solid #789582;
     outline-offset: 3px;
 }
-.headshot-placeholder {
+.headshot {
     width: 100%;
     aspect-ratio: 1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    display: block;
+    object-fit: cover;
     border: 1px solid #d5dfd8;
     border-radius: 20px;
-    background: #f3f8f5;
-    color: #496b58;
-    text-align: center;
-    font-weight: 600;
     box-shadow: 0 10px 28px rgba(28, 54, 40, 0.12);
 }
 .projects-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; }
@@ -214,7 +209,7 @@ footer .resume-link { display: inline-block; margin-bottom: 0.75rem; }
     .hero h1 { font-size: clamp(2.6rem, 10vw, 4rem); }
     section { padding: 72px 24px; }
     .about-layout { grid-template-columns: 1fr; gap: 36px; }
-    .headshot-placeholder { max-width: 340px; margin: 0 auto; }
+    .headshot { max-width: 408px; margin: 0 auto; }
     .projects-grid { grid-template-columns: 1fr; gap: 28px; }
     .project-card:last-child:nth-child(odd) { grid-column: auto; width: 100%; }
 }
@@ -260,9 +255,7 @@ identify priority areas for conservation, develop green corridor networks, and b
 wildlife movement and ecological connectivity.
 </p>
 </div>
-<div class="headshot-placeholder" role="img" aria-label="Placeholder for Cassandra Clubb's headshot">
-Headshot photo goes here
-</div>
+<img class="headshot" src="Joe-Clubb.webp" alt="Joe Clubb">
 </div>
 </section>
 
